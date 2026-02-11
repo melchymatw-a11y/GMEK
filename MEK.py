@@ -20,3 +20,6 @@ elif total <= 50:
     print("Fail")
 else:
     print("Please enter a number between 1 and 100")
+
+
+
